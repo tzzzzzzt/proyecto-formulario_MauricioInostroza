@@ -1,0 +1,45 @@
+
+
+label{
+    margin: 20px;
+}
+
+*{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+
+body{
+    background-image: url("../img/fondo.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+
+h1{
+    text-align: center;
+    font-size: 40px;
+    background-color: bisque;
+}
+
+form{
+    margin: 0 auto;
+    width: 1000px;
+    text-align: center;
+    height: auto;
+    background-color:blanchedalmond;
+}
+
+.bold{
+    font-weight: bolder;
+    font-style: oblique;
+    
+}
+
+button{
+    width: 200px;
+    height: 40px;
+}
